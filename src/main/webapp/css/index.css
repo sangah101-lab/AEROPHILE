@@ -1,0 +1,313 @@
+
+@charset "UTF-8";
+
+/* =========================
+   MAIN VISUAL
+========================= */
+
+.main-visual {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1152 / 434;
+    margin-top: 0;
+}
+
+.visual-image {
+    position: absolute;
+}
+
+.visual-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* LEFT IMAGE */
+
+.image-left {
+    position: absolute;
+    left: 0;
+    top: 6.91%;
+    width: 55%;
+    height: auto;
+    z-index: 1;
+}
+
+/* RIGHT IMAGE */
+
+.image-right {
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 55%;
+    height: auto;
+    z-index: 2;
+}
+
+/* CENTER VIDEO */
+
+.main-video {
+    position: absolute;
+    left: 36.37%;
+    top: 19.12%;
+    width: 30.47%;
+    height: auto;
+    z-index: 3;
+}
+
+.main-video video {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* =========================
+   SLOGAN
+========================= */
+
+.slogan {
+    width: 100%;
+    padding: 100px 20px 90px;
+
+    text-align: center;
+    font-size: 30px;
+    letter-spacing: 25px;
+    color: #7295bd;
+}
+
+/* =========================
+   FEATURED PRODUCTS
+========================= */
+
+.featured {
+    width: 100%;
+    padding: 20px 5% 120px;
+    text-align: center;
+}
+
+.featured-title {
+    font-size: 32px;
+    color: #5287b5;
+    font-weight: normal;
+    letter-spacing: 3px;
+}
+
+.featured-subtitle {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #8caac3;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 500px);
+    justify-content: center;
+
+    gap: 75px 70px;
+    margin: 60px auto 0;
+    max-width: 100%;
+}
+
+.product-item {
+    min-width: 0;
+}
+
+/* =========================
+   ABOUT FRUTIGER AERO
+========================= */
+
+.about-aero {
+    position: relative;
+    width: 100%;
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 100px 3% 160px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.about-title {
+    align-self: flex-start;
+    text-align: left;
+
+    font-size: 42px;
+    font-weight: normal;
+    letter-spacing: 2px;
+    color: #5287b5;
+}
+
+.about-content {
+    width: 52%;
+    align-self: flex-end;
+    text-align: right;
+    margin-top: 65px;
+}
+
+.about-content p {
+    margin-bottom: 25px;
+
+    font-size: 18px;
+    line-height: 2.2;
+    color: #6589a8;
+    word-break: keep-all;
+}
+
+.about-image {
+    position: absolute;
+    left: 8%;
+    top: 220px;
+    width: 360px;
+}
+
+.about-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+
+    animation: cdFloat 5s ease-in-out infinite;
+
+    filter: drop-shadow(
+        0 0 12px rgba(130,195,245,.25)
+    );
+
+    transition: filter .4s ease;
+}
+
+@keyframes cdFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.about-image img:hover {
+    filter: drop-shadow(
+        0 0 25px rgba(100,180,255,.6)
+    );
+}
+
+/* =========================
+   TEXT SCRAMBLE EFFECT
+========================= */
+
+.scramble-text {
+    color: #5287b5;
+}
+
+.scramble-text .dud {
+    color: #a5d9ed;
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 768px) {
+
+    .slogan {
+        font-size: 15px;
+        padding: 35px 10px 60px;
+        letter-spacing: 8px;
+    }
+
+    .featured {
+        padding: 50px 5% 80px;
+    }
+
+    .featured-title {
+        font-size: 22px;
+    }
+
+    .featured-subtitle {
+        font-size: 12px;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(
+            2,
+            minmax(0, 1fr)
+        );
+
+        gap: 20px;
+        margin-top: 40px;
+    }
+
+    .about-aero {
+        padding: 70px 6% 100px;
+    }
+
+    .about-title {
+        font-size: 27px;
+    }
+
+    .about-content {
+        width: 85%;
+        margin-top: 40px;
+    }
+
+    .about-content p {
+        font-size: 14px;
+        line-height: 2;
+    }
+
+    .about-image {
+        position: static;
+        width: 70%;
+        margin: 35px auto;
+    }
+}
+
+/* ADMIN EDIT BUTTON */
+.edit-product-btn {
+    display: block;
+    margin: 12px auto 15px;
+    padding: 9px 22px;
+
+    border: 1px solid #79a9d3;
+    border-radius: 25px;
+
+    background: linear-gradient(
+        to bottom,
+        #ffffff 0%,
+        #d8ecfc 45%,
+        #87b8df 52%,
+        #afd5f0 100%
+    );
+
+    color: #315c84;
+    font-family: 'DotGothic16', sans-serif;
+    font-size: 12px;
+    letter-spacing: 1px;
+
+    box-shadow:
+        inset 0 2px 3px rgba(255,255,255,0.95),
+        0 3px 8px rgba(80,130,180,0.22);
+
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.edit-product-btn:hover {
+    background: linear-gradient(
+        to bottom,
+        #ffffff,
+        #c8e8ff 45%,
+        #6da8d9 52%,
+        #9ecbed
+    );
+
+    box-shadow:
+        inset 0 2px 4px rgba(255,255,255,1),
+        0 4px 12px rgba(80,130,180,0.35);
+
+    transform: translateY(-2px);
+}
+
+.edit-product-btn:active {
+    transform: translateY(1px);
+}

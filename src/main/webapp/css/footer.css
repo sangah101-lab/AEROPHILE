@@ -1,0 +1,140 @@
+
+@charset "UTF-8";
+
+/* =========================
+   AEROPHILE COMMON FOOTER
+========================= */
+
+.footer {
+    box-sizing: border-box;
+
+    width: 98%;
+    margin: 0 auto 1%;
+    padding: 40px 5% 20px;
+
+    border-radius: 45px;
+    border: 1px solid #91b9df;
+
+    background: linear-gradient(
+        155deg,
+        rgba(248,253,255,.86),
+        rgba(178,214,238,.65) 55%,
+        rgba(228,245,255,.74)
+    );
+
+    box-shadow:
+        inset 0 2px 4px white,
+        0 5px 25px rgba(105,156,180,.18);
+
+    color: #345c76;
+    font-family: 'DotGothic16', sans-serif;
+}
+
+/* =========================
+   FOOTER TOP
+========================= */
+
+.footer .footer-top {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+/* =========================
+   BRAND
+========================= */
+
+.footer .footer-brand strong {
+    font-size: 23px;
+    letter-spacing: 3px;
+    color: #4d8fb6;
+}
+
+.footer .footer-brand p {
+    margin-top: 12px;
+    font-size: 12px;
+}
+
+.footer .contact-email {
+    margin: 0;
+    font-size: 12px;
+    color: #345c76;
+}
+
+/* =========================
+   FOOTER LINKS
+========================= */
+
+.footer .footer-links {
+    display: flex;
+    gap: 65px;
+}
+
+.footer .footer-links > div {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+}
+
+.footer .footer-links h3 {
+    margin-bottom: 8px;
+    font-size: 13px;
+    color: #345c76;
+}
+
+.footer .footer-links a {
+    color: #345c76;
+    font-size: 12px;
+    text-decoration: none;
+
+    transition: color .2s;
+}
+
+.footer .footer-links a:hover {
+    color: #1686b5;
+    text-decoration: underline;
+}
+
+/* =========================
+   FOOTER BOTTOM
+========================= */
+
+.footer .footer-bottom {
+    margin-top: 45px;
+    padding-top: 18px;
+
+    border-top: 1px solid #a5c8df;
+
+    text-align: center;
+    font-size: 10px;
+    letter-spacing: 1px;
+    color: #527b97;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 850px) {
+
+    .footer .footer-top {
+        flex-direction: column;
+    }
+
+    .footer .footer-links {
+        gap: 30px;
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .footer {
+        padding: 35px 6% 20px;
+        border-radius: 30px;
+    }
+
+    .footer .footer-links {
+        gap: 25px;
+    }
+}
