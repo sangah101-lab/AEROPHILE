@@ -465,7 +465,7 @@ public class MemberDao {
 	               + "UPDATED_AT = SYSDATE "
 	               + "WHERE MEMBER_ID = ? "
 	               + "AND MEMBER_ID <> 'admin' "
-	               + "AND MEMBER_STATUSIN('Y', 'N')";
+	               + "AND MEMBER_STATUS IN('Y', 'N')";
 
 	    try {
 	        con = DBConnection.getConnection();
